@@ -2,19 +2,19 @@ import Container from "@/components/ui/Container";
 import SectionHeading from "@/components/ui/SectionHeading";
 
 const STATS = [
-  { value: "3.2+", label: "Years Experience" },
+  { value: "3.8+", label: "Years Experience" },
   { value: "2", label: "Professional Roles" },
-  { value: "6+", label: "Core Technologies" },
-  { value: "100%", label: "Backend Focus" },
+  { value: "8+", label: "Core Technologies" },
+  { value: "100%", label: "Full Stack Focus" },
 ] as const;
 
 const FOCUS_AREAS = [
   "Java & Spring Ecosystem",
-  "RESTful API Development",
-  "Fintech Platforms",
+  "Angular Frontend Development",
+  "RESTful API & Microservices",
+  "Fintech & Enterprise Platforms",
   "Database Design & ORM",
-  "Cloud & Security",
-  "Third-Party Integrations",
+  "Cloud, Security & CI/CD",
 ] as const;
 
 export default function AboutSection() {
@@ -28,8 +28,8 @@ export default function AboutSection() {
       <Container className="relative z-10">
         <SectionHeading
           label="About"
-          title="Crafting reliable backend architecture"
-          description="A focused backend engineer building systems that handle real-world financial transactions and enterprise workloads."
+          title="Crafting reliable full-stack architecture"
+          description="A focused full-stack developer building systems that handle real-world financial transactions and enterprise workloads."
         />
 
         <div className="grid gap-12 lg:grid-cols-5 lg:gap-16">
@@ -38,15 +38,15 @@ export default function AboutSection() {
             {/* Professional summary */}
             <div className="space-y-5">
               <p className="text-base leading-relaxed text-text-secondary lg:text-lg">
-                I am a Java backend developer with over three years of hands-on
-                experience designing and building server-side applications for
-                fintech and enterprise domains. My work centers on{" "}
+                I am a Java Full Stack Developer with over 3.8 years of hands-on
+                experience developing and integrating enterprise web application
+                modules. My work centers on{" "}
                 <span className="font-medium text-text-primary">
-                  Spring Boot
+                  Java &amp; Spring Boot
                 </span>
                 ,{" "}
                 <span className="font-medium text-text-primary">
-                  Hibernate ORM
+                  Angular
                 </span>
                 , and{" "}
                 <span className="font-medium text-text-primary">
@@ -55,13 +55,13 @@ export default function AboutSection() {
                 .
               </p>
               <p className="text-base leading-relaxed text-text-secondary lg:text-lg">
-                Currently, I develop scalable financial transaction platforms
-                that integrate multiple third-party payment services, including
-                payment gateways, domestic money transfers, and bill payment
-                systems. Previously, I contributed to enterprise booking
-                platforms with complex modules spanning user management,
-                property listings, reservation workflows, and real-time
-                notifications.
+                Currently, I develop enterprise onboarding and digital financial
+                services platforms with microservices architecture, Angular-based
+                frontend modules, and third-party financial API integrations
+                including Payment Gateway, Payout, BBPS, AEPS, and DMT.
+                Previously, I contributed to enterprise booking platforms with
+                complex modules spanning user management, property listings,
+                reservation workflows, and real-time notifications.
               </p>
               <p className="text-base leading-relaxed text-text-secondary lg:text-lg">
                 I bring practical experience with{" "}
@@ -78,9 +78,9 @@ export default function AboutSection() {
                 </span>
                 , and{" "}
                 <span className="font-medium text-text-primary">
-                  third-party service integrations
-                </span>{" "}
-                including SMS, WhatsApp, and PDF generation.
+                  CI/CD deployment workflows
+                </span>
+                {" "}for production-grade applications.
               </p>
             </div>
 
@@ -136,7 +136,7 @@ export default function AboutSection() {
                   <span className="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-primary" />
                   <span className="text-text-secondary">
                     <span className="font-medium text-text-primary">
-                      Backend Developer
+                      Java Full Stack Developer
                     </span>{" "}
                     at Instant Mudra Technologies Pvt Ltd
                   </span>
@@ -145,9 +145,9 @@ export default function AboutSection() {
                   <span className="mt-1 h-1.5 w-1.5 shrink-0 rounded-full bg-secondary" />
                   <span className="text-text-secondary">
                     <span className="font-medium text-text-primary">
-                      Java Developer
+                      Java Full Stack Developer
                     </span>{" "}
-                    at Direction Software LLP
+                    at Stylus Systems Private Limited
                   </span>
                 </div>
                 <div className="flex items-start gap-3">
@@ -165,7 +165,7 @@ export default function AboutSection() {
                     <span className="font-medium text-text-primary">
                       Best Employee Award
                     </span>{" "}
-                    — two consecutive months
+                    — six consecutive months
                   </span>
                 </div>
               </div>

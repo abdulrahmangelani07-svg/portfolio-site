@@ -58,6 +58,7 @@ export default function Header() {
               <li key={link.href}>
                 <Link
                   href={link.href}
+                  {...(link.isExternal ? { target: "_blank", rel: "noopener noreferrer" } : {})}
                   className="rounded-lg px-3 py-2 text-sm font-medium text-text-secondary transition-colors hover:text-primary"
                 >
                   {link.label}
@@ -116,6 +117,7 @@ export default function Header() {
               <li key={link.href}>
                 <Link
                   href={link.href}
+                  {...(link.isExternal ? { target: "_blank", rel: "noopener noreferrer" } : {})}
                   className="text-2xl font-medium text-text-primary transition-colors hover:text-primary"
                   onClick={() => setMobileOpen(false)}
                 >

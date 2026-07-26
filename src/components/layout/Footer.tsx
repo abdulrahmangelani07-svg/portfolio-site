@@ -59,7 +59,7 @@ export default function Footer() {
               </span>
             </p>
             <p className="mt-1 text-sm text-text-muted">
-              Java Backend Developer
+              Java Full Stack Developer
             </p>
           </div>
 

@@ -5,7 +5,6 @@ import ExperienceSection from "@/components/sections/ExperienceSection";
 import ProjectsSection from "@/components/sections/ProjectsSection";
 import EducationSection from "@/components/sections/EducationSection";
 import ContactSection from "@/components/sections/ContactSection";
-import { SITE_CONFIG } from "@/lib/constants";
 
 export default function Home() {
   return (
@@ -33,13 +32,14 @@ export default function Home() {
               <h1 className="text-4xl font-bold tracking-tight text-text-primary sm:text-5xl lg:text-7xl">
                 Building robust{" "}
                 <span className="bg-gradient-to-r from-primary to-secondary bg-clip-text text-transparent">
-                  backend systems
+                  full-stack systems
                 </span>{" "}
                 with Java &amp; Spring Boot
               </h1>
               <p className="mt-6 max-w-2xl text-lg text-text-secondary lg:text-xl">
-                {SITE_CONFIG.name} &mdash; {SITE_CONFIG.location}.{" "}
-                {`3+ years crafting scalable microservices, REST APIs, and fintech platforms.`}
+                IT Engineer &amp; Java Full Stack Developer with 3.8 years of
+                experience. Specializing in building secure, high-performance
+                enterprise applications with Spring Boot, Java, and AWS.
               </p>
             </div>
 
@@ -73,7 +73,7 @@ export default function Home() {
 
             {/* Quick tech stack */}
             <div className="flex flex-wrap gap-3 pt-4">
-              {["Java", "Spring Boot", "Hibernate", "MySQL", "AWS", "REST APIs"].map(
+              {["Java", "Spring Boot", "Angular", "Hibernate", "MySQL", "AWS", "REST APIs", "Microservices"].map(
                 (tech) => (
                   <span
                     key={tech}

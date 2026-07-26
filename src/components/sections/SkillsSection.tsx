@@ -7,9 +7,9 @@ const CATEGORY_ACCENT: Record<string, string> = {
   "Frameworks & Architecture": "from-purple-400 to-purple-600",
   Database: "from-amber-400 to-amber-600",
   Security: "from-rose-400 to-rose-600",
-  "Cloud & Storage": "from-sky-400 to-sky-600",
+  "Cloud & DevOps": "from-sky-400 to-sky-600",
   "API & Development Tools": "from-emerald-400 to-emerald-600",
-  "DevOps & Methodology": "from-indigo-400 to-indigo-600",
+  "Testing & Methodology": "from-indigo-400 to-indigo-600",
 };
 
 const CATEGORY_DOT: Record<string, string> = {
@@ -17,9 +17,9 @@ const CATEGORY_DOT: Record<string, string> = {
   "Frameworks & Architecture": "bg-purple-400",
   Database: "bg-amber-400",
   Security: "bg-rose-400",
-  "Cloud & Storage": "bg-sky-400",
+  "Cloud & DevOps": "bg-sky-400",
   "API & Development Tools": "bg-emerald-400",
-  "DevOps & Methodology": "bg-indigo-400",
+  "Testing & Methodology": "bg-indigo-400",
 };
 
 export default function SkillsSection() {

@@ -17,7 +17,7 @@ const EDUCATION_DATA = [
 const AWARDS_DATA = [
   {
     title: "Best Employee Award",
-    detail: "Recognized for two consecutive months",
+    detail: "Received for six consecutive months in recognition of consistent performance and delivery",
   },
 ] as const;
 
