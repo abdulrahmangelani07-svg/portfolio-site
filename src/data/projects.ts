@@ -43,7 +43,7 @@ export const PROJECTS_DATA: ProjectEntry[] = [
     tagline: "Full-featured property rental and booking platform",
     role: "Java Full Stack Developer",
     company: "Stylus Systems Private Limited",
-    period: "Nov 2022 — Dec 2024",
+    period: "Jul 2022 — Dec 2024",
     description:
       "A full-stack property rental and booking platform covering user management, property listings, advanced search and filters, bookings, favourites, and a review and rating system. Built with Spring Boot, Hibernate/JPA, and MySQL, with SMS/WhatsApp notifications and PDF generation for booking confirmations and invoices.",
     technologies: [

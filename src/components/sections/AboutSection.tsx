@@ -2,7 +2,7 @@ import Container from "@/components/ui/Container";
 import SectionHeading from "@/components/ui/SectionHeading";
 
 const STATS = [
-  { value: "3.8+", label: "Years Experience" },
+  { value: "4+", label: "Years Experience" },
   { value: "2", label: "Professional Roles" },
   { value: "8+", label: "Core Technologies" },
   { value: "100%", label: "Full Stack Focus" },
@@ -38,7 +38,7 @@ export default function AboutSection() {
             {/* Professional summary */}
             <div className="space-y-5">
               <p className="text-base leading-relaxed text-text-secondary lg:text-lg">
-                I am a Java Full Stack Developer with over 3.8 years of hands-on
+                I am a Java Full Stack Developer with over 4+ years of hands-on
                 experience developing and integrating enterprise web application
                 modules. My work centers on{" "}
                 <span className="font-medium text-text-primary">

@@ -37,7 +37,7 @@ export default function Home() {
                 with Java &amp; Spring Boot
               </h1>
               <p className="mt-6 max-w-2xl text-lg text-text-secondary lg:text-xl">
-                IT Engineer &amp; Java Full Stack Developer with 3.8 years of
+                IT Engineer &amp; Java Full Stack Developer with 4+ years of
                 experience. Specializing in building secure, high-performance
                 enterprise applications with Spring Boot, Java, and AWS.
               </p>

@@ -42,7 +42,7 @@ export const EXPERIENCE_DATA: ExperienceEntry[] = [
     company: "Stylus Systems Private Limited",
     role: "Java Full Stack Developer",
     location: "Mumbai, India",
-    period: "Nov 2022 — Dec 2024",
+    period: "Jul 2022 — Dec 2024",
     isCurrent: false,
     projectName: "Staycove — Property Rental & Booking Platform",
     technologies: [
